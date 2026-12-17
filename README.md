@@ -2,9 +2,10 @@
 
 A lightweight, server-side web application built with **C++17**, **MySQL**, and **Apache HTTP (`httpd`) CGI** on Fedora Linux. Users can search and filter a relational movie database by partial title, genre, and release year range through a clean HTML5/CSS3 web interface.
 
-![Demo Screenshot](docs/demo.png)
 
----
+
+
+--- <img width="1920" height="1080" alt="Project_Showcase_1_GIF" src="https://github.com/user-attachments/assets/32028edf-27b0-4069-a79e-24442c44b142" />
 
 ## Architecture
 
