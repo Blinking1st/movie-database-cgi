@@ -5,7 +5,7 @@ A lightweight, server-side web application built with **C++17**, **MySQL**, and 
 
 
 
---- <img width="360" height="360" alt="Project_Showcase_1_GIF" src="https://github.com/user-attachments/assets/32028edf-27b0-4069-a79e-24442c44b142" />
+--- <img width="660" height="360" alt="Project_Showcase_1_GIF" src="https://github.com/user-attachments/assets/32028edf-27b0-4069-a79e-24442c44b142" />
 
 ## Architecture
 
